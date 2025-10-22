@@ -1,0 +1,5 @@
+﻿  main.cpp
+C:\Users\husey\source\repos\ReversedLinkedList\main.cpp(14,16): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+C:\Users\husey\source\repos\ReversedLinkedList\main.cpp(12,11): warning C4101: 'temp2': yerel değişken başvurusu kaldırıldı
+C:\Users\husey\source\repos\ReversedLinkedList\main.cpp(12,6): warning C4101: 'temp': yerel değişken başvurusu kaldırıldı
+  ReversedLinkedList.vcxproj -> C:\Users\husey\source\repos\ReversedLinkedList\x64\Debug\ReversedLinkedList.exe
